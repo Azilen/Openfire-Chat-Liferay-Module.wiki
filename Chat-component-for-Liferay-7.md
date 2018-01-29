@@ -91,7 +91,6 @@ Now our Openfire, LDAP and Liferay setup is done. We are ready to install Chat c
   * xmpp.hostname=localhost
   * xmpp.domain.name=localhost
   * xmpp.http.bind.port=7070
-* Copy all jar files from additional_jars folder and paste it into liferay portal/osgi/portal/
 * Restart Liferay Sever after putting portal-ext.properties file.
 * Deploy chat component in Liferay.
 * Go to any Site and create one page.
