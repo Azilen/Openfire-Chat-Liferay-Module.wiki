@@ -1,6 +1,7 @@
-As a first step we need to configure Apache directory server for LDAP if that setup is not already exists. LDAP will be needed in order to use common user for Open Fire and Liferay.
-Configure Apache Directory Server for LDAP: 
-Setup of Apache Directory server
+As a first step we need to configure Apache directory server for LDAP if that setup is not already exists. LDAP will be needed in order to use common user for Open Fire and Liferay.  
+
+**Configure Apache Directory Server for LDAP:**  
+Setup of Apache Directory server  
 * Install Apache Directory Studio from http://directory.apache.org/studio/downloads.html
 * Once installation is done open it
 * Now you have to configure LDAP server
@@ -30,18 +31,19 @@ https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_N
 ![New entry wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20wizard-4.png)
 * Your LDAP setup is completed. Now you can use your LDAP server in Liferay as well open fire.
 
-We are done with setting up LDAP now we will use this LDAP server details in Liferay for LDAP integration
+We are done with setting up LDAP now we will use this LDAP server details in Liferay for LDAP integration.  
 
-Configure Liferay :
+**Configure Liferay :**  
 * Install vanilla Liferay 7.
 * Start Liferay server.
 * Login with Administrator and go to Control Panel -> Instance setting -> Authentication -> LDAP ->  Click on Add LDAP Server. 
 * Add respective LDAP server configurations.  For reference check below.
 ![Configure LDAP in Liferay](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Liferay_configure%20LDAP.png)
 * Liferay LDAP field name and Openfire User mapping field name must match here I took Liferay user screen name as cn for LDAP and same in Openfire LDAP.
-* Click on Save button.
-Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. We will use same LDAP server in configuring Openfire with LDAP.
-Configure Openfire Server :
+* Click on Save button.  
+
+Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. We will use same LDAP server in configuring Openfire with LDAP.  
+**Configure Openfire Server :**  
 * To setup openfire Liferay and LDAP setup should be done successfully as openfire setup will need atleast 1 user to be exported in LDAP who can be added as admin. 
    * If you don’t have Openfire setup installed already then please go to its official site and follow instructions.
                   https://www.igniterealtime.org/projects/openfire/documentation.jsp.
@@ -83,7 +85,7 @@ Configure Openfire Server :
 ![Creating group in Openfire](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_Group%20creation-2.png)
 *Click on Save Changes.
  
-Now our Openfire, LDAP and Liferay setup is done. We are ready to install Chat component into Liferay 7.
+Now our Openfire, LDAP and Liferay setup is done. We are ready to install Chat component into Liferay 7.  
 * Add below properties in portal-ext.properties.
   * xmpp.openfire.rest.url=http://localhost
   * xmpp.openfire.rest.port=9090
