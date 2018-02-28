@@ -9,7 +9,8 @@ xmpp.http.bind.port=7070
 
 Please use below setting for LDAP configuration:  
 
-**Configuration for LDAP server:**
+**Configuration for LDAP server:**  
+
 Base Provider URL:http://27.109.15.4:10389
 Base DN:dc=example,dc=com
 Principal:uid=admin,ou=system
