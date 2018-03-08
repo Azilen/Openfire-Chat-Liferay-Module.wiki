@@ -1,3 +1,5 @@
+This app will only work in Tomcat container.
+
 Use below properties(portal-ext.properties) for open fire:  
 
 xmpp.openfire.rest.url=http://27.109.15.4  
