@@ -3,7 +3,7 @@ This app will only work in Tomcat container.
 First of all use below setting for LDAP configuration in your tomcat
 
 **Configuration for LDAP server:**  
-
+![LDAP Configuration]( Openfire-Chat-Liferay-Module/images/LDAP Configuration.png )
 Base Provider URL:ldap://27.109.15.4:10389   
 Base DN:dc=example,dc=com  
 Principal:uid=admin,ou=system  
