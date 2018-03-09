@@ -41,3 +41,11 @@ Users DN:ou=xmpp,dc=example,dc=com
 User Default Object Classes:top,person,inetOrgPerson,organizationalPerson  
 Groups DN:ou=groups,dc=example,dc=com  
 Group Default Object Classes:top,groupOfUniqueNames  
+
+Login credentials for Liferay to use for this app:
+Email Address:test@liferay.com
+Password:test
+
+Other user to test this app
+Email Address:hitesh@azilen.com
+password:test
