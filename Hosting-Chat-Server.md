@@ -1,35 +1,17 @@
 As a first step we need to configure Apache directory server for LDAP if that setup is not already exists. LDAP will be needed in order to use common user for Open Fire and Liferay.  
+1. Pre-requisites
+   * Install LDAP
+   * Install Openfire
+1. LDAP Configuration on Liferay
+1. Openfire Configuration on Liferay
 
-**Configure Apache Directory Server for LDAP:**  
-Setup of Apache Directory server  
-* Install Apache Directory Studio from http://directory.apache.org/studio/downloads.html
-* Once installation is done open it
-* Now you have to configure LDAP server
-* Right click on LDAP Servers area and select New -> New Server.
-![Create New Server in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20Server.png)
-* You will get dialog where you need to select Apache DS 2.0.0 and click on Finish
-![Create New Server in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_Create%20server.png)
-* You can get server created in LDAP Servers area. Right click on it and start the server.
-* Once your LDAP server is started, you can create connection in Connections area.
-* Right click on Connections area and then select New Connection
-![Adding new connection in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_Add%20new%20connection.png)
-* Add connection name, host and port for your LDAP server and click on Next
-https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20connection%20wizard.png
-* Add Base DN and Password information by selecting Simple Authentication method and click on Finish. Password for LDAP is secret by default.
-![Adding new connection wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20connection%20wizard-2.png)
-* If you LDAP is started properly then your connection will be successful.
-* Once your connection is successful you need to create ou(organizationUnit) in LDAP.
-* Right click on dc=example,dc=com property and select New-> New Entry option
-![Adding New entry in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20in%20server.png)
-* Select "Use existing entry as a Template" on New Entry dialog box and click on Next.
-![New entry wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20wizard.png)
-* Now add O in search area for add component and you will organizationlUnit add that option and remove domain option and click on Next
-![New entry wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20wizard-2.png)
-* Select Parent as dc=example,dc=com and add RDN information and click on Next
-![New entry wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20wizard-3.png)
-* Your Entry is created and shown to you for final step. Click on Finish button.
-![New entry wizard in LDAP](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/LDAP_New%20entry%20wizard-4.png)
-* Your LDAP setup is completed. Now you can use your LDAP server in Liferay as well open fire.
+**1. Pre-requisites**  
+   * Install LDAP  
+   * Install LDAP from below different options.  
+   1. Open LDAP - https://www.openldap.org/software/download/  
+   1. Apache Directory Studio LDAP server - http://directory.apache.org/studio/downloads.html  
+  
+   * Once LDAP setup is completed, you can use your LDAP server in Liferay as well open fire.
 
 We are done with setting up LDAP now we will use this LDAP server details in Liferay for LDAP integration.  
 
