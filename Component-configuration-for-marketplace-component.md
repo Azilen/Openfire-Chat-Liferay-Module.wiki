@@ -1,15 +1,6 @@
 This app will only work in Tomcat container.
 
-Use below properties(portal-ext.properties) for open fire:  
-
-xmpp.openfire.rest.url=http://27.109.15.4  
-xmpp.openfire.rest.port=9090  
-xmpp.openfire.rest.auth.token=kIgPPNaW1RzpRXX1  
-xmpp.hostname=27.109.15.4  
-xmpp.domain.name=27.109.15.4  
-xmpp.http.bind.port=7070  
-
-Please use below setting for LDAP configuration:  
+First of all use below setting for LDAP configuration in your tomcat
 
 **Configuration for LDAP server:**  
 
@@ -42,10 +33,21 @@ User Default Object Classes:top,person,inetOrgPerson,organizationalPerson
 Groups DN:ou=groups,dc=example,dc=com  
 Group Default Object Classes:top,groupOfUniqueNames  
 
-Login credentials for Liferay to use for this app:
-Email Address:test@liferay.com
-Password:test
+Use below properties(portal-ext.properties) for open fire and restart tomcat server:  
 
-Other user to test this app
-Email Address:hitesh@azilen.com
-password:test
+xmpp.openfire.rest.url=http://27.109.15.4  
+xmpp.openfire.rest.port=9090  
+xmpp.openfire.rest.auth.token=kIgPPNaW1RzpRXX1  
+xmpp.hostname=27.109.15.4  
+xmpp.domain.name=27.109.15.4  
+xmpp.http.bind.port=7070
+
+Place the app on page and then logout the application and login again with one of the user.  
+
+Login credentials for Liferay to use for this app:  
+Email Address:test@liferay.com 
+Password:test  
+
+Other user to test this app  
+Email Address:hitesh@azilen.com  
+password:test  
