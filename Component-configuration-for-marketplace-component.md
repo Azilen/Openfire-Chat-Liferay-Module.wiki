@@ -1,5 +1,9 @@
 This app will only work in Tomcat container.
 
+1. Configure LDAP in Liferay
+2. Configure portal-ext properties in Liferay
+
+**1. Configure LDAP in Liferay**
 First of all use below setting for LDAP configuration in your tomcat
 
 **Configuration for LDAP server:**  
@@ -33,6 +37,7 @@ User Default Object Classes:top,person,inetOrgPerson,organizationalPerson
 Groups DN:ou=groups,dc=example,dc=com  
 Group Default Object Classes:top,groupOfUniqueNames  
 
+**2. Configure portal-ext properties in Liferay**
 Use below properties(portal-ext.properties) for open fire and restart tomcat server:  
 
 xmpp.openfire.rest.url=http://27.109.15.4  
