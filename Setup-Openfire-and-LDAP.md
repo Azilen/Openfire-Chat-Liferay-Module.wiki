@@ -2,7 +2,8 @@
 
 This page covers setup of LDAP and Openfire.
 
-# 1. Setup LDAP
+# Prerequisites
+## 1. Setup LDAP
 
 It is possible to use any LDAP server and configure it in Liferay.
 
@@ -16,13 +17,14 @@ You can find more information at following links.
 * [Download](https://www.openldap.org/software/download/)
 * [Installation](https://www.openldap.org/doc/)
 
-# 2. Setup Openfire
+## 2. Setup Openfire
 * [Download](https://www.igniterealtime.org/downloads/) 
 * [Installation](https://www.igniterealtime.org/projects/openfire/documentation.jsp)
 
 * Once LDAP and Openfire are installed, we need to configure Liferay and Openfire to connect with LDAP.
 
-**Configure Liferay for LDAP**
+# **Configuration of Liferay**
+## **Configure Liferay for LDAP**
 * Install vanilla Liferay 7.
 * Start Liferay server.
 * Login with Administrator and go to Control Panel -> Instance setting -> Authentication -> LDAP ->  Click on Add LDAP Server. 
@@ -33,7 +35,7 @@ You can find more information at following links.
 
 Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. We will use same LDAP server in configuring Openfire with LDAP.
 
-**Configure Openfire Server**  
+## **Configure Openfire Server**  
 * To setup openfire, Liferay and LDAP setup should be done successfully as openfire setup will need atleast 1 user to be exported in LDAP who can be added as admin. 
    * If openfire is already installed with default settings then you need to configure it with LDAP. Please follow below steps. 
    * Stop openfire.
@@ -64,7 +66,7 @@ Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. 
 ![Creating group in Openfire](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_Group%20creation-2.png)
 *Click on Save Changes.
  
-**Configure Openfire Chat Module in Liferay 7**
+## **Configure Openfire Chat Module in Liferay 7**
 * Add below properties in portal-ext.properties.
   * xmpp.openfire.rest.url=http://<Openfire_Server_IP_Address_Or_Host_Name>
   * xmpp.openfire.rest.port=9090
