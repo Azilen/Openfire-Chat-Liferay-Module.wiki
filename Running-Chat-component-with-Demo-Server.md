@@ -1,58 +1,61 @@
-This app will only work in Tomcat container.
+Once Chat Module is installed via Liferay Marketplace, you can use following steps to connect to Demo Server.
 
-1. Configure LDAP in Liferay
-2. Configure portal-ext properties in Liferay
+The process contains mainly two tasks.
+* Connect with LDAP service from Liferay.
+* Setup Openfire configurations into Liferay.
 
-**1. Configure LDAP in Liferay**  
-Use of demo LDAP server's configuration in your tomcat
+For this tutorial, it is assumed that Liferay is hosted in Tomcat Container.
 
-**Configuration for LDAP server:**  
+# 1. Connect with LDAP service from Liferay
 
-Base Provider URL:ldap://27.109.15.4:10389   
-Base DN:dc=example,dc=com  
-Principal:uid=admin,ou=system  
-Credentials:secret  
+Use following LDAP settings in your Liferay LDAP Settings
 
-_Users section_  
+**Configuration for LDAP server**
+Base Provider URL:ldap://lrchatdemo.azilen.com:10389
+Base DN:dc=example,dc=com
+Principal:uid=admin,ou=system
+Credentials:secret
 
-Authentication Search Filter:(mail=@email_address@)  
-Import Search Filter:(objectClass=inetOrgPerson)  
-Screen Name:cn  
-Email Address:mail  
-password:userPassword  
-First Name:givenName  
-Last Name:sn  
+**_Users section_**
+Authentication Search Filter:(mail=@email_address@)
+Import Search Filter:(objectClass=inetOrgPerson)
+Screen Name:cn
+Email Address:mail
+password:userPassword
+First Name:givenName
+Last Name:sn
 
-_Groups Section_ 
+**_Groups Section_**
+Import Search Filter:(objectClass=groupOfUniqueNames)
+Group Mapping:cn
+Description:description
+user:uniqueMember
 
-Import Search Filter:(objectClass=groupOfUniqueNames)  
-Group Mapping:cn  
-Description:description  
-user:uniqueMember  
+**_Export Section_**
+Users DN:ou=xmpp,dc=example,dc=com
+User Default Object Classes:top,person,inetOrgPerson,organizationalPerson
+Groups DN:ou=groups,dc=example,dc=com
+Group Default Object Classes:top,groupOfUniqueNames
 
-_Export Section_  
 
-Users DN:ou=xmpp,dc=example,dc=com  
-User Default Object Classes:top,person,inetOrgPerson,organizationalPerson  
-Groups DN:ou=groups,dc=example,dc=com  
-Group Default Object Classes:top,groupOfUniqueNames  
+**LDAP Users**
+**User 1**
+* User Name: demouser1@liferay.com
+* Password: demouser1
 
-**2. Configure portal-ext properties in Liferay**  
-Use below properties(portal-ext.properties) for open fire and restart tomcat server:  
+**User 2**
+* User Name: demouser2@liferay.com
+* Password: demouser2
 
-xmpp.openfire.rest.url=http://27.109.15.4  
-xmpp.openfire.rest.port=9090  
-xmpp.openfire.rest.auth.token=kIgPPNaW1RzpRXX1  
-xmpp.hostname=27.109.15.4  
-xmpp.domain.name=27.109.15.4  
+# 2. Setup Openfire configurations into Liferay
+In Liferay, by configuring portal-ext.properties file, it is possible to connect with Openfire system.
+Use below properties(portal-ext.properties) for Openfire and restart tomcat server.  
+
+xmpp.openfire.rest.url=http://lrchatdemo.azilen.com
+xmpp.openfire.rest.port=9090
+xmpp.openfire.rest.auth.token=kIgPPNaW1RzpRXX1
+xmpp.hostname=lrchatdemo.azilen.com
+xmpp.domain.name=lrchatdemo.azilen.com
 xmpp.http.bind.port=7070
 
-Place the app on page and then logout the application and login again with one of the user.  
-
-Login credentials for Liferay to use for this app:  
-Email Address:test@liferay.com 
-Password:test  
-
-Other user to test this app  
-Email Address:hitesh@azilen.com  
-password:test  
+Once chat module is deployed on one of the Liferay page, use any of the LDAP users credentials to connect with LDAP server.
