@@ -8,7 +8,7 @@ For this tutorial, it is assumed that Liferay is hosted in Tomcat Container.
 
 # 1. Connect with LDAP service from Liferay
 
-Use following LDAP settings in your Liferay LDAP Settings
+Use following LDAP settings in your Liferay LDAP Settings (Control Panel -> Instance setting -> Authentication -> LDAP ->  Click on Add LDAP Server)
 
 **Configuration for LDAP server**
 
