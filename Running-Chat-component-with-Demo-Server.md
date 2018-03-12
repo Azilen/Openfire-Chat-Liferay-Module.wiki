@@ -4,7 +4,7 @@ This app will only work in Tomcat container.
 2. Configure portal-ext properties in Liferay
 
 **1. Configure LDAP in Liferay**  
-First of all use below setting for LDAP configuration in your tomcat
+Use of demo LDAP server's configuration in your tomcat
 
 **Configuration for LDAP server:**  
 
