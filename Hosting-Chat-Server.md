@@ -11,10 +11,8 @@ As a first step we need to configure Apache directory server for LDAP if that se
    1. Open LDAP - https://www.openldap.org/software/download/  
    1. Apache Directory Studio LDAP server - http://directory.apache.org/studio/downloads.html  
   
-   * Once LDAP setup is completed, you can use your LDAP server in Liferay as well open fire.
-
-We are done with setting up LDAP now we will use this LDAP server details in Liferay for LDAP integration.  
-
+   * Once LDAP setup is completed, you can use your LDAP server in Liferay as well open fire
+  
 **Configure Liferay :**  
 * Install vanilla Liferay 7.
 * Start Liferay server.
@@ -26,7 +24,7 @@ We are done with setting up LDAP now we will use this LDAP server details in Lif
 
 Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. We will use same LDAP server in configuring Openfire with LDAP.  
 **Configure Openfire Server :**  
-* To setup openfire Liferay and LDAP setup should be done successfully as openfire setup will need atleast 1 user to be exported in LDAP who can be added as admin. 
+* To setup openfire, Liferay and LDAP setup should be done successfully as openfire setup will need atleast 1 user to be exported in LDAP who can be added as admin. 
    * If you don’t have Openfire setup installed already then please go to its official site and follow instructions.
                   https://www.igniterealtime.org/projects/openfire/documentation.jsp.
    * If openfire is already installed with default settings then you need to configure it with LDAP. Please follow below steps. 
@@ -36,21 +34,12 @@ Liferay is connected with LDAP now we can see all the users of LDAP in Liferay. 
    * Start Openfire.
    * Openfire server default start on 9090 port. You can access admin console with http://localhost:9090
    * Once you start openfire, it will open admin console where you can set properties like database, language, ldap, etc.
-* First step will be set language.
-![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_Setup%20wizard-1.png)
-* Second step will be to setup server host detail.
-![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-2.png)
-* Third Step will be to setup database details.
-![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-3.png)
-![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-4.png)
-* Fourth step will be for profile setting.
-![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-5.png)
-* Now its time to do configuration of LDAP server, Here I have selected Directory server.
+* In wizard you will see step to do configuration of LDAP server, Here I have selected Directory server.
 ![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-5.png)
 ![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-6.png)
 ![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-7.png)
 ![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-8.png)
-* Fifth step is set up admin account.
+* Final step is set up admin account.
 ![Openfire setup wizard](https://github.com/Azilen/Openfire-Chat-Liferay-Module/blob/master/images/Openfire_setup%20wizard-9.png)
 * Finish the set up of Openfire and login again in admin console.
 * Once you login with admin console then you can setup http-bind setting in server settings.
