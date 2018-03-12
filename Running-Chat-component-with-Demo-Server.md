@@ -11,12 +11,14 @@ For this tutorial, it is assumed that Liferay is hosted in Tomcat Container.
 Use following LDAP settings in your Liferay LDAP Settings
 
 **Configuration for LDAP server**
+
 Base Provider URL:ldap://lrchatdemo.azilen.com:10389
 Base DN:dc=example,dc=com
 Principal:uid=admin,ou=system
 Credentials:secret
 
 **_Users section_**
+
 Authentication Search Filter:(mail=@email_address@)
 Import Search Filter:(objectClass=inetOrgPerson)
 Screen Name:cn
@@ -26,12 +28,14 @@ First Name:givenName
 Last Name:sn
 
 **_Groups Section_**
+
 Import Search Filter:(objectClass=groupOfUniqueNames)
 Group Mapping:cn
 Description:description
 user:uniqueMember
 
 **_Export Section_**
+
 Users DN:ou=xmpp,dc=example,dc=com
 User Default Object Classes:top,person,inetOrgPerson,organizationalPerson
 Groups DN:ou=groups,dc=example,dc=com
@@ -39,6 +43,7 @@ Group Default Object Classes:top,groupOfUniqueNames
 
 
 **LDAP Users**
+
 **User 1**
 * User Name: demouser1@liferay.com
 * Password: demouser1
@@ -48,6 +53,7 @@ Group Default Object Classes:top,groupOfUniqueNames
 * Password: demouser2
 
 # 2. Setup Openfire configurations into Liferay
+
 In Liferay, by configuring portal-ext.properties file, it is possible to connect with Openfire system.
 Use below properties(portal-ext.properties) for Openfire and restart tomcat server.  
 
