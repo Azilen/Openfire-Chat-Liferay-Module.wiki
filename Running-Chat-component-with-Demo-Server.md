@@ -45,11 +45,11 @@ Use following LDAP settings in your Liferay LDAP Settings (Control Panel -> Inst
 **LDAP Users**
 
 **User 1**
-* User Name: demouser1@liferay.com
+* User Name: demouser1@azilen.com
 * Password: demouser1
 
 **User 2**
-* User Name: demouser2@liferay.com
+* User Name: demouser2@azilen.com
 * Password: demouser2
 
 # 2. Setup Openfire configurations into Liferay
