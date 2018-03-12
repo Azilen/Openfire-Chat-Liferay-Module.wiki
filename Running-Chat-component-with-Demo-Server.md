@@ -43,7 +43,7 @@ Use following LDAP settings in your Liferay LDAP Settings (Control Panel -> Inst
 
 
 **LDAP Users**
-
+Please find below demo LDAP users that we can use at demo server.
 **User 1**
 * User Name: demouser1@azilen.com
 * Password: demouser1
